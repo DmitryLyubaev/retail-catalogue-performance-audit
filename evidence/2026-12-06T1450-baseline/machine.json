@@ -1,0 +1,24 @@
+{
+  "cpu": {
+    "model": "Intel(R) Xeon(R) CPU E3-1240 v3 @ 3.40GHz",
+    "count": 8
+  },
+  "memoryGiB": 15.9,
+  "os": "Windows_NT 10.0.19045 x64",
+  "node": "v24.14.0",
+  "postgres": {
+    "version": "PostgreSQL 16.16 on x86_64-pc-linux-musl, compiled by gcc (Alpine 15.2.0) 15.2.0, 64-bit",
+    "settings": {
+      "effective_cache_size": "524288 8kB",
+      "jit": "on",
+      "max_parallel_workers_per_gather": "2",
+      "random_page_cost": "4",
+      "shared_buffers": "16384 8kB",
+      "work_mem": "4096 kB"
+    }
+  },
+  "docker": {
+    "serverVersion": "29.7.2",
+    "otherRunningContainers": 0
+  }
+}

@@ -1,0 +1,54 @@
+/* request_id=plan */
+SELECT p.id, p.name, p.price_cents, c.slug, p.description, true AS in_stock
+FROM products p
+JOIN categories c ON c.id = p.category_id
+WHERE p.category_id = $1
+  AND EXISTS (SELECT 1 FROM variants v JOIN stock s ON s.variant_id = v.id
+               WHERE v.product_id = p.id AND s.on_hand - s.reserved > 0)
+ORDER BY p.name, p.id
+LIMIT $2 OFFSET $3
+
+-- values: [1,24,48]
+
+Limit  (cost=37261.46..37261.52 rows=24 width=222) (actual time=313.434..313.442 rows=24 loops=1)
+  Buffers: shared hit=9361
+  ->  Sort  (cost=37261.34..37271.39 rows=4020 width=222) (actual time=313.429..313.436 rows=72 loops=1)
+        Sort Key: p.name COLLATE "C", p.id
+        Sort Method: top-N heapsort  Memory: 54kB
+        Buffers: shared hit=9361
+        ->  Nested Loop  (cost=35705.89..37117.23 rows=4020 width=222) (actual time=308.164..312.339 rows=3915 loops=1)
+              Buffers: shared hit=9355
+              ->  Seq Scan on categories c  (cost=0.00..1.26 rows=1 width=12) (actual time=0.006..0.009 rows=1 loops=1)
+                    Filter: (id = 1)
+                    Rows Removed by Filter: 20
+                    Buffers: shared hit=1
+              ->  Hash Join  (cost=35705.89..37075.76 rows=4020 width=217) (actual time=308.154..311.995 rows=3915 loops=1)
+                    Hash Cond: (p.id = v.product_id)
+                    Buffers: shared hit=9354
+                    ->  Seq Scan on products p  (cost=0.00..1313.00 rows=4629 width=217) (actual time=0.002..2.757 rows=4629 loops=1)
+                          Filter: (category_id = 1)
+                          Rows Removed by Filter: 25371
+                          Buffers: shared hit=938
+                    ->  Hash  (cost=35380.27..35380.27 rows=26050 width=4) (actual time=307.943..307.946 rows=25322 loops=1)
+                          Buckets: 32768  Batches: 1  Memory Usage: 1147kB
+                          Buffers: shared hit=8416
+                          ->  HashAggregate  (cost=35119.77..35380.27 rows=26050 width=4) (actual time=298.449..303.132 rows=25322 loops=1)
+                                Group Key: v.product_id
+                                Batches: 1  Memory Usage: 1809kB
+                                Buffers: shared hit=8416
+                                ->  Hash Join  (cost=3342.40..33922.29 rows=478989 width=4) (actual time=46.323..249.502 rows=303961 loops=1)
+                                      Hash Cond: (s.variant_id = v.id)
+                                      Buffers: shared hit=8416
+                                      ->  Seq Scan on stock s  (cost=0.00..29322.51 rows=478989 width=4) (actual time=0.006..130.489 rows=303961 loops=1)
+                                            Filter: ((on_hand - reserved) > 0)
+                                            Rows Removed by Filter: 1133006
+                                            Buffers: shared hit=7768
+                                      ->  Hash  (cost=1845.51..1845.51 rows=119751 width=8) (actual time=45.861..45.862 rows=119751 loops=1)
+                                            Buckets: 131072  Batches: 1  Memory Usage: 5702kB
+                                            Buffers: shared hit=648
+                                            ->  Seq Scan on variants v  (cost=0.00..1845.51 rows=119751 width=8) (actual time=0.006..16.632 rows=119751 loops=1)
+                                                  Buffers: shared hit=648
+Planning:
+  Buffers: shared hit=100
+Planning Time: 1.109 ms
+Execution Time: 314.907 ms
