@@ -13,9 +13,12 @@
   "scripts": {
     "db:up": "node scripts/db-up.mjs",
     "db:down": "node scripts/compose.mjs stop",
-    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "typecheck": "tsc -p tsconfig.json --noEmit && tsc -p apps/api/tsconfig.json --noEmit",
     "test:unit": "vitest run tests/unit",
-    "seed": "tsx scripts/seed.ts"
+    "seed": "tsx scripts/seed.ts",
+    "build:shared": "npm run build -w @rcpa/shared",
+    "build:api": "npm run build:shared && npm run build -w @rcpa/api",
+    "start:api": "node apps/api/dist/main.js"
   },
   "devDependencies": {
     "@types/node": "^26.6.11",
