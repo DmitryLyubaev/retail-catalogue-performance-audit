@@ -1,0 +1,41 @@
+/* request_id=plan */
+SELECT count(*)::int AS total
+FROM products p
+WHERE p.category_id = $1
+  AND EXISTS (SELECT 1 FROM variants v JOIN stock s ON s.variant_id = v.id
+               WHERE v.product_id = p.id AND s.on_hand - s.reserved > 0)
+
+-- values: [1]
+
+Aggregate  (cost=37086.18..37086.19 rows=1 width=4) (actual time=294.986..294.991 rows=1 loops=1)
+  Buffers: shared hit=9354
+  ->  Hash Join  (cost=35706.23..37076.12 rows=4022 width=0) (actual time=290.226..294.792 rows=3915 loops=1)
+        Hash Cond: (p.id = v.product_id)
+        Buffers: shared hit=9354
+        ->  Seq Scan on products p  (cost=0.00..1313.00 rows=4629 width=4) (actual time=0.007..3.462 rows=4629 loops=1)
+              Filter: (category_id = 1)
+              Rows Removed by Filter: 25371
+              Buffers: shared hit=938
+        ->  Hash  (cost=35380.42..35380.42 rows=26065 width=4) (actual time=290.087..290.090 rows=25322 loops=1)
+              Buckets: 32768  Batches: 1  Memory Usage: 1147kB
+              Buffers: shared hit=8416
+              ->  HashAggregate  (cost=35119.77..35380.42 rows=26065 width=4) (actual time=280.350..284.852 rows=25322 loops=1)
+                    Group Key: v.product_id
+                    Batches: 1  Memory Usage: 1809kB
+                    Buffers: shared hit=8416
+                    ->  Hash Join  (cost=3342.40..33922.29 rows=478989 width=4) (actual time=38.467..233.175 rows=303961 loops=1)
+                          Hash Cond: (s.variant_id = v.id)
+                          Buffers: shared hit=8416
+                          ->  Seq Scan on stock s  (cost=0.00..29322.51 rows=478989 width=4) (actual time=0.008..126.363 rows=303961 loops=1)
+                                Filter: ((on_hand - reserved) > 0)
+                                Rows Removed by Filter: 1133006
+                                Buffers: shared hit=7768
+                          ->  Hash  (cost=1845.51..1845.51 rows=119751 width=8) (actual time=38.015..38.016 rows=119751 loops=1)
+                                Buckets: 131072  Batches: 1  Memory Usage: 5702kB
+                                Buffers: shared hit=648
+                                ->  Seq Scan on variants v  (cost=0.00..1845.51 rows=119751 width=8) (actual time=0.007..12.956 rows=119751 loops=1)
+                                      Buffers: shared hit=648
+Planning:
+  Buffers: shared hit=239
+Planning Time: 2.262 ms
+Execution Time: 296.348 ms

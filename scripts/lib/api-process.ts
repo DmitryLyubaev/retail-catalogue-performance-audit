@@ -7,12 +7,19 @@ export type Phase = 'baseline' | 'fixed';
 export const API_PORT = 3445;
 const apiDir = fileURLToPath(new URL('../../apps/api/', import.meta.url));
 
+/**
+ * Fails if anything listens on the port. Checks the wildcard address and 127.0.0.1 separately:
+ * on Windows a wildcard listen succeeds even when another process holds 127.0.0.1 only, and the
+ * benches and the Vite proxy connect to 127.0.0.1.
+ */
 export async function assertPortFree(port: number): Promise<void> {
-  await new Promise<void>((resolve, reject) => {
-    const srv = createServer();
-    srv.once('error', () => reject(new Error(`port ${port} in use`)));
-    srv.listen(port, () => srv.close(() => resolve()));
-  });
+  for (const host of [undefined, '127.0.0.1']) {
+    await new Promise<void>((resolve, reject) => {
+      const srv = createServer();
+      srv.once('error', () => reject(new Error(`port ${port} in use`)));
+      srv.listen(port, host, () => srv.close(() => resolve()));
+    });
+  }
 }
 
 export async function startApi(opts: { phase: Phase; logRequests: boolean }): Promise<{ stop(): Promise<void>; baseUrl: string }> {
@@ -22,7 +29,7 @@ export async function startApi(opts: { phase: Phase; logRequests: boolean }): Pr
     env: { ...process.env, PORT: String(API_PORT), CATALOGUE_QUERY: opts.phase, LOG_REQUESTS: opts.logRequests ? '1' : '0' },
     stdio: ['ignore', 'inherit', 'inherit'],
   });
-  const baseUrl = `http://localhost:${API_PORT}`;
+  const baseUrl = `http://127.0.0.1:${API_PORT}`; // one address for API, benches and proxy
   let exited = false;
   child.once('exit', () => (exited = true));
 

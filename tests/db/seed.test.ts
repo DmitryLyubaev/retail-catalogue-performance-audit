@@ -3,6 +3,7 @@ import { describe, expect, it } from 'vitest';
 import { CATEGORIES } from '@rcpa/shared';
 import { CATALOGUES, withClient, type CatalogueId } from '../../scripts/lib/db.ts';
 import { computeFingerprint } from '../../scripts/lib/fingerprint.ts';
+import { applyPhase } from '../../scripts/lib/phase.ts';
 
 const EXPECTED_PRODUCTS: Record<CatalogueId, number> = { large: 30_000, small: 1_500 };
 const IN_STOCK = `EXISTS (SELECT 1 FROM variants v JOIN stock s ON s.variant_id = v.id
@@ -23,7 +24,9 @@ describe.each(CATALOGUES)('seeded %s catalogue', (c) => {
     });
   });
 
-  it('has no indexes on variants or stock beyond their primary keys', async () => {
+  it('has no indexes on variants or stock beyond their primary keys (baseline state)', async () => {
+    // The audit and verify leave the fix's indexes in place; the seed itself creates none.
+    await applyPhase(c, 'baseline');
     await withClient(c, async (q) => {
       const r = await q.query(
         "select tablename, indexname from pg_indexes where tablename in ('variants','stock') order by 1",

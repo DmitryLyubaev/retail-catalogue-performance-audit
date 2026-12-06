@@ -60,8 +60,33 @@ async function main(): Promise<void> {
       phase: { type: 'string', default: 'both' },
       smoke: { type: 'boolean', default: false },
       out: { type: 'string' },
+      'plans-only': { type: 'boolean', default: false },
+      'indexes-with-baseline-query': { type: 'boolean', default: false },
     },
   });
+
+  if (values['plans-only']) {
+    // Supporting evidence only: the baseline query's plans on the large catalogue with the fix's
+    // indexes present (shows that indexes alone do not help), then the index state is restored.
+    if (!values['indexes-with-baseline-query'] || !values.out) {
+      throw new Precondition('--plans-only needs --indexes-with-baseline-query and --out <dir>');
+    }
+    const hadIndexes = await withClient('large', async (q) =>
+      (await q.query("select 1 from pg_indexes where indexname = 'stock_available_variant_idx'")).rowCount === 1,
+    );
+    mkdirSync(join(values.out, 'plans'), { recursive: true });
+    await applyPhase('large', 'fixed');
+    try {
+      const plans = await capturePlans({ catalogue: 'large', variant: 'baseline' });
+      write(values.out, 'plans/large-baseline-with-indexes-count.txt', plans.count);
+      write(values.out, 'plans/large-baseline-with-indexes-page.txt', plans.page);
+    } finally {
+      if (!hadIndexes) await applyPhase('large', 'baseline');
+    }
+    console.log(`audit: wrote baseline-query plans with the fix indexes to ${join(values.out, 'plans')}`);
+    return;
+  }
+
   if (!['baseline', 'fixed', 'both'].includes(values.phase!)) throw new Precondition(`unknown phase: ${values.phase}`);
   const phases: Phase[] = values.phase === 'both' ? ['baseline', 'fixed'] : [values.phase as Phase];
   const catalogues: CatalogueId[] = values.smoke ? ['small'] : ['large', 'small'];

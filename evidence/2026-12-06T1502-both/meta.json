@@ -1,0 +1,22 @@
+{
+  "startedAt": "2026-12-06T05:02:05.886Z",
+  "commit": "5533ca4058f23d6e1ff992ae54e7803504e106b1",
+  "dirty": false,
+  "phases": [
+    "baseline",
+    "fixed"
+  ],
+  "catalogues": [
+    "large",
+    "small"
+  ],
+  "smoke": false,
+  "api": {
+    "warmup": 20,
+    "n": 200
+  },
+  "browser": {
+    "warmup": 3,
+    "n": 30
+  }
+}
