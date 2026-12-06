@@ -50,4 +50,18 @@ describe('audit preconditions (stop before measuring anything)', () => {
       await new Promise((resolve) => blocker.close(resolve));
     }
   });
+
+  // On Windows a wildcard listen succeeds even when another process holds 127.0.0.1 only,
+  // and the benches and the Vite proxy connect to 127.0.0.1.
+  it.each([3445, 4445])('refuses to start when port %i is taken on 127.0.0.1 only', async (port) => {
+    const blocker: Server = createServer();
+    await new Promise<void>((resolve) => blocker.listen(port, '127.0.0.1', resolve));
+    try {
+      const r = audit(['--phase', 'baseline', '--smoke']);
+      expect(r.status).not.toBe(0);
+      expect(r.output).toContain(`port ${port} in use`);
+    } finally {
+      await new Promise((resolve) => blocker.close(resolve));
+    }
+  });
 });

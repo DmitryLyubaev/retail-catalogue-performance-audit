@@ -3,7 +3,7 @@ import { referencePage, serializeProductPage, type CatalogueSnapshot, type Produ
 import { withClient } from '../../scripts/lib/db.ts';
 import { loadSnapshot } from '../helpers/snapshot.ts';
 
-const BASE = 'http://localhost:3445';
+const BASE = 'http://127.0.0.1:3445';
 const AUDITED: ProductQuery = { catalogue: 'large', category: 'footwear', availability: 'in_stock', page: 3, pageSize: 24 };
 const url = (q: Record<string, string>) => `${BASE}/api/products?${new URLSearchParams(q)}`;
 
