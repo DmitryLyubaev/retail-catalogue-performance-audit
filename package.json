@@ -18,7 +18,8 @@
     "seed": "tsx scripts/seed.ts",
     "build:shared": "npm run build -w @rcpa/shared",
     "build:api": "npm run build:shared && npm run build -w @rcpa/api",
-    "start:api": "node apps/api/dist/main.js"
+    "start:api": "node apps/api/dist/main.js",
+    "verify": "tsx scripts/verify.ts"
   },
   "devDependencies": {
     "@types/node": "^26.6.11",

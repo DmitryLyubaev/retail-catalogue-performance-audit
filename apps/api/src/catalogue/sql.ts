@@ -42,15 +42,6 @@ export function buildProductSql(variant: QueryVariant, q: ProductQuery, requestI
   if (q.availability === 'out_of_stock') where.push(`NOT ${inStockExists(variant)}`);
   const whereSql = where.length ? `WHERE ${where.join('\n  AND ')}` : '';
 
-  // When the filter fixes availability, in_stock is a constant. For availability=all it is a
-  // semi-join (hashed subquery) evaluated once per query, using the same row condition.
-  const inStockColumn =
-    q.availability === 'in_stock'
-      ? 'true'
-      : q.availability === 'out_of_stock'
-        ? 'false'
-        : `p.id IN (SELECT v.product_id FROM variants v JOIN stock s ON s.variant_id = v.id WHERE ${AVAILABLE_ROW[variant]})`;
-
   const count: SqlText = {
     text: `${comment(requestId)}
 SELECT count(*)::int AS total
@@ -60,16 +51,37 @@ ${whereSql}`,
   };
 
   const pageValues = [...values, q.pageSize, (q.page - 1) * q.pageSize];
-  const page: SqlText = {
-    text: `${comment(requestId)}
-SELECT p.id, p.name, p.price_cents, c.slug, p.description, ${inStockColumn} AS in_stock
+  const limitOffset = `LIMIT $${pageValues.length - 1} OFFSET $${pageValues.length}`;
+  const columns = 'p.id, p.name, p.price_cents, c.slug, p.description';
+
+  // When the filter fixes availability, in_stock is a constant. For availability=all it is
+  // computed for the page's own rows only, with the same row condition (one semi-join).
+  const pageText =
+    q.availability === 'all'
+      ? `${comment(requestId)}
+WITH pg AS (
+  SELECT ${columns}
+  FROM products p
+  JOIN categories c ON c.id = p.category_id
+  ${whereSql}
+  ORDER BY p.name, p.id
+  ${limitOffset}
+), available AS (
+  SELECT DISTINCT v.product_id
+  FROM variants v JOIN stock s ON s.variant_id = v.id
+  WHERE v.product_id IN (SELECT id FROM pg) AND ${AVAILABLE_ROW[variant]}
+)
+SELECT pg.*, (a.product_id IS NOT NULL) AS in_stock
+FROM pg LEFT JOIN available a ON a.product_id = pg.id
+ORDER BY pg.name, pg.id`
+      : `${comment(requestId)}
+SELECT ${columns}, ${q.availability === 'in_stock'} AS in_stock
 FROM products p
 JOIN categories c ON c.id = p.category_id
 ${whereSql}
 ORDER BY p.name, p.id
-LIMIT $${pageValues.length - 1} OFFSET $${pageValues.length}`,
-    values: pageValues,
-  };
+${limitOffset}`;
+  const page: SqlText = { text: pageText, values: pageValues };
 
   return { count, page };
 }

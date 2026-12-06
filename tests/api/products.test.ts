@@ -27,6 +27,12 @@ describe('GET /api/products', () => {
     expect(await r.json()).toEqual(referencePage(large, { ...AUDITED, availability: 'all', page: 2 }));
   });
 
+  it('computes inStock for availability=all without per-row work: the last page of everything responds within 10 s', async () => {
+    const last = Math.ceil(30_000 / 24);
+    const r = await fetch(url({ catalogue: 'large', page: String(last) }), { signal: AbortSignal.timeout(10_000) });
+    expect(await r.json()).toEqual(referencePage(large, { ...AUDITED, category: 'all', availability: 'all', page: last }));
+  });
+
   it('sets Server-Timing with db-count, db-page, serialize and total, and Cache-Control no-store', async () => {
     const r = await fetch(url({ catalogue: 'small' }));
     expect(r.headers.get('cache-control')).toBe('no-store');
