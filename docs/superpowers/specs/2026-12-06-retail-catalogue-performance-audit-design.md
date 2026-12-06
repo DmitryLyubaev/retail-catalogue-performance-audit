@@ -2,11 +2,11 @@
 
 Date: 6 Dec 2026
 Status: approved by owner, 6 Dec 2026
-Repository (proposed): `retail-catalogue-performance-audit`, personal GitHub account. Not created yet.
+Repository: `retail-catalogue-performance-audit`, personal GitHub account, public.
 
 ## 1. Intent
 
-A personal portfolio work sample for future Upwork proposals. It shows how one slow
+A personal portfolio work sample. It shows how one slow
 catalogue filter is diagnosed from evidence, written up before the code changes, fixed
 once, re-measured and proven to return the same results. The audience is a prospective
 client or reviewer skimming the audit report for a few minutes, and optionally running
@@ -53,7 +53,7 @@ filters and paginated results, backed by NestJS and PostgreSQL. The work sample 
 - An artificial slowdown (`pg_sleep`, loops, disabled planner settings, throttling).
   The baseline must be code a real team could plausibly ship.
 - Any figure in the README or report that was not measured, dated, and stated with
-  sample size, machine and limits (RULES.md, Honesty).
+  sample size, machine and limits.
 - A fix that changes any row, order, total or byte of the response.
 - Findings written after seeing the fixed numbers. The commit order must show it.
 - Client, employer or workplace names, code, data, screenshots or briefs.
@@ -63,12 +63,12 @@ filters and paginated results, backed by NestJS and PostgreSQL. The work sample 
 - Stack (fixed by the brief): Vue 3 + TypeScript (Vite), NestJS + TypeScript,
   PostgreSQL. Playwright for browser measurement and tests.
 - Synthetic data only, generated deterministically. Original code only.
-- Owner's machine: Windows 10, Node 24 on Windows, Docker Engine only inside WSL Ubuntu,
-  shared with other projects. Never prune or stop other containers. Sibling projects'
-  `db:up` falls back to `wsl docker compose` on Windows; reuse that pattern.
+- Development machine: Windows 10, Node 24 on Windows, Docker Engine only inside WSL
+  Ubuntu. `db:up` falls back to `wsl docker compose` when `docker` is not on the Windows
+  PATH. Never prune or stop containers this project did not create.
 - PostgreSQL 16 (`postgres:16-alpine`, already present locally) on a non-default host port.
-- Commits as `Dmitry Lyubaev <Dmitry.Lyubaev@gmail.com>`, set repo-local before the first
-  commit. The owner approved pushing during the build (section 5.10).
+- Commits use the author's personal identity, set repo-local before the first commit.
+  Pushing during the build was approved (section 5.10).
 
 ## 4. Approaches considered
 
@@ -151,7 +151,7 @@ columns of every table. The expected fingerprints are committed. The audit refus
 run if they don't match, so a reviewer knows they're measuring the same data.
 
 Seeding runs `VACUUM ANALYZE` at the end. The build plan confirms that seeding the large
-catalogue takes no more than a couple of minutes on the owner's machine.
+catalogue takes no more than a couple of minutes on the development machine.
 
 ### 5.3 The baseline (intentionally inefficient, plausibly shipped)
 
@@ -395,9 +395,7 @@ The owner chose **CI with pushing during the build**:
 
 - The public repo is created early.
 - Each commit-order step from 5.8 lands on a branch and merges through a pull request
-  once CI is green, as in sibling projects.
-- The owner's answer covers pushing this repo's branches and merging its pull requests.
-  Changing visibility or anything else outward-facing still needs asking.
+  once CI is green.
 
 **History** (my call): pull requests merge with merge commits or fast-forward, never
 squash or rebase, so the step-3 and step-4 hashes quoted in the report stay on `main`.

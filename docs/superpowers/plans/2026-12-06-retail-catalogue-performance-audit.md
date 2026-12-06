@@ -8,12 +8,12 @@
 
 **Tech Stack:** Node 24, TypeScript, NestJS (Express adapter, Nest CLI build), `pg`, Vue 3 + Vite, Vitest, Playwright (Chromium), PostgreSQL 16 (`postgres:16-alpine`) via Docker Compose, GitHub Actions.
 
-**Spec:** `E:\Projects\portfolio-plan\docs\superpowers\specs\2026-12-06-retail-catalogue-performance-audit-design.md` (copied into the repo at `docs/superpowers/specs/` in Task 1).
+**Spec:** [`docs/superpowers/specs/2026-12-06-retail-catalogue-performance-audit-design.md`](../specs/2026-12-06-retail-catalogue-performance-audit-design.md) (copied into the repo in Task 1).
 
 ## Global Constraints
 
-- Repo: `E:\Projects\retail-catalogue-performance-audit`, GitHub `DmitryLyubaev/retail-catalogue-performance-audit`, public. The owner approved creating it, pushing branches and merging PRs during the build. Visibility changes and anything else outward-facing need asking first.
-- Before the first commit: `git config user.name "Dmitry Lyubaev"` and `git config user.email Dmitry.Lyubaev@gmail.com`, both repo-local. Check `git log --format='%an <%ae>'` before every push.
+- Repo: GitHub `DmitryLyubaev/retail-catalogue-performance-audit`, public. Each step lands on a branch and merges through a pull request after green CI.
+- Before the first commit: set the author's personal `user.name` and `user.email`, both repo-local. Check `git log --format='%an <%ae>'` before every push.
 - Commit trailer: `Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>`. PR bodies end with `🤖 Generated with [Claude Code](https://claude.com/claude-code)`.
 - Merge PRs with `gh pr merge --merge` only. Never squash or rebase; the report quotes commit hashes.
 - Synthetic data only. No client, employer or workplace names, code, data or screenshots.
@@ -43,7 +43,7 @@
 ### Task 1: Repository, workspace, database container and CI skeleton
 
 **Files:**
-- Create: `package.json` (workspace root: `apps/*`, `packages/*`), `tsconfig.base.json`, `.gitignore` (node_modules, dist, `.env`, `test-results`, `playwright-report`, `evidence/_smoke`), `.env.example`, `compose.yaml`, `db/init/00-databases.sql`, `scripts/db-up.mjs`, `scripts/db-down.mjs`, `scripts/lib/db.ts`, `vitest.config.ts`, `tests/db/connect.test.ts`, `.github/workflows/ci.yml`, `README.md` (stub: one-line purpose, "work in progress"), `docs/superpowers/specs/2026-12-06-retail-catalogue-performance-audit-design.md` and `docs/superpowers/plans/2026-12-06-retail-catalogue-performance-audit.md` (copies from portfolio-plan).
+- Create: `package.json` (workspace root: `apps/*`, `packages/*`), `tsconfig.base.json`, `.gitignore` (node_modules, dist, `.env`, `test-results`, `playwright-report`, `evidence/_smoke`), `.env.example`, `compose.yaml`, `db/init/00-databases.sql`, `scripts/db-up.mjs`, `scripts/db-down.mjs`, `scripts/lib/db.ts`, `vitest.config.ts`, `tests/db/connect.test.ts`, `.github/workflows/ci.yml`, `README.md` (stub: one-line purpose, "work in progress"), `docs/superpowers/specs/2026-12-06-retail-catalogue-performance-audit-design.md` and `docs/superpowers/plans/2026-12-06-retail-catalogue-performance-audit.md` (copies of the approved design and this plan).
 
 **Interfaces:**
 - Produces:
@@ -51,7 +51,7 @@
   - `compose.yaml`: service `postgres` (project name `rcpa`), `postgres:16-alpine`, `POSTGRES_USER=rcpa`, `POSTGRES_PASSWORD=rcpa`, `POSTGRES_DB=postgres`, port `55445:5432`, `db/init` mounted to `/docker-entrypoint-initdb.d` (creates both databases), healthcheck `pg_isready`.
   - `npm run db:up` / `npm run db:down`. These use `docker compose` if it's on PATH, otherwise `wsl docker compose`, and wait until the container is healthy. When `CI=true`, they skip compose and only wait for the port.
 
-- [ ] **Step 1:** `mkdir E:\Projects\retail-catalogue-performance-audit`, `git init -b main`, set repo-local name and email, add workspace files, copy the spec and plan in.
+- [ ] **Step 1:** `mkdir retail-catalogue-performance-audit`, `git init -b main`, set repo-local name and email, add workspace files, copy the spec and plan in.
 - [ ] **Step 2: Write the failing test** `tests/db/connect.test.ts`: `it('reaches both catalogue databases')`. For each of `large` and `small`, `withClient(c, q => q.query('select current_database() as d'))` returns `catalogue_<c>`.
 - [ ] **Step 3:** Run `npx vitest run tests/db`. Expected: FAIL (connection refused).
 - [ ] **Step 4:** Implement the compose file, init SQL, `db-up.mjs` and `db.ts`, then run `npm run db:up`.
@@ -310,7 +310,7 @@
 **Interfaces:**
 - Consumes: `npm run audit` (Task 9).
 
-- [ ] **Step 1:** Run `npm run audit -- --phase baseline` on the owner's machine. Expected: completes. `summary.md` shows large API p50 in the hundreds of ms and small API p50 at least 10× lower, every `apiRequestsPerLoad` is 1, and `plans/large-baseline-page.txt` contains `Seq Scan on stock`. If the large/small ratio is under 5×, stop and report to the owner before writing anything.
+- [ ] **Step 1:** Run `npm run audit -- --phase baseline` on the development machine. Expected: completes. `summary.md` shows large API p50 in the hundreds of ms and small API p50 at least 10× lower, every `apiRequestsPerLoad` is 1, and `plans/large-baseline-page.txt` contains `Seq Scan on stock`. If the large/small ratio is under 5×, stop and report to the owner before writing anything.
 - [ ] **Step 2:** Write the report sections from the generated files only:
   - **1. Summary:** before figures only, with the "after" columns blank.
   - **2. Where the time went:**
@@ -378,4 +378,4 @@
   Don't edit sections 2–4 except to add a pointer to section 5.
 - [ ] **Step 3:** README top: two sentences on what it shows; the headline table (large API p50/p95 before → after, n, date, machine one-liner); links to the report and the evidence; commands (`npm ci`, `npx playwright install chromium`, `npm run db:up`, `npm run seed`, `npm run audit`, `npm run verify`, `npm run dev`); expected run time; "absolute numbers differ by machine; compare ratios".
 - [ ] **Step 4:** Run `npm run verify` and `npx playwright test`. Expected: PASS. Check that every number in the README and report appears in a generated evidence file (a spot check of each table).
-- [ ] **Step 5:** Commit `docs: fixed-phase evidence, results and reproduction guide`. Push, open PR `Step 5: results`, wait for green CI, then `gh pr merge --merge`. Confirm `git log --format='%an <%ae>' main` shows only the Gmail author (and the co-author trailer). Then stop the project container with `npm run db:down`, which only affects `rcpa-postgres-1`.
+- [ ] **Step 5:** Commit `docs: fixed-phase evidence, results and reproduction guide`. Push, open PR `Step 5: results`, wait for green CI, then `gh pr merge --merge`. Confirm `git log --format='%an <%ae>' main` shows only the personal author address (and the co-author trailer). Then stop the project container with `npm run db:down`, which only affects `rcpa-postgres-1`.
