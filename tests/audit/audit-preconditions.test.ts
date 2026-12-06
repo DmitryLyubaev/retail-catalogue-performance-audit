@@ -17,10 +17,10 @@ function audit(args: string[], env: Record<string, string> = {}) {
 }
 
 describe('audit preconditions (stop before measuring anything)', () => {
-  it('refuses a phase that does not exist yet', () => {
-    const r = audit(['--phase', 'fixed', '--smoke']);
+  it('refuses an unknown phase', () => {
+    const r = audit(['--phase', 'turbo', '--smoke']);
     expect(r.status).not.toBe(0);
-    expect(r.output).toContain('phase fixed is not available yet');
+    expect(r.output).toContain('unknown phase: turbo');
   });
 
   it('refuses an unreachable or unseeded database', () => {
