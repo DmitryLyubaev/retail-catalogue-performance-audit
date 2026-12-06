@@ -1,0 +1,48 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      CI: 'true'
+      PGPASSWORD: rcpa
+    services:
+      postgres:
+        image: postgres:16-alpine
+        env:
+          POSTGRES_USER: rcpa
+          POSTGRES_PASSWORD: rcpa
+          POSTGRES_DB: postgres
+        ports:
+          - 55445:5432
+        options: >-
+          --health-cmd "pg_isready -U rcpa -d postgres"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - name: Create catalogue databases
+        run: psql -h localhost -p 55445 -U rcpa -d postgres -f db/init/00-databases.sql
+      - run: npm ci
+      - run: npm run db:up
+      - run: npm run typecheck
+      - run: npx vitest run

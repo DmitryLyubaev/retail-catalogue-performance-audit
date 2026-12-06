@@ -1,0 +1,17 @@
+name: rcpa
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: rcpa
+      POSTGRES_PASSWORD: rcpa
+      POSTGRES_DB: postgres
+    ports:
+      - "55445:5432"
+    volumes:
+      - ./db/init:/docker-entrypoint-initdb.d:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U rcpa -d postgres"]
+      interval: 2s
+      timeout: 3s
+      retries: 20
