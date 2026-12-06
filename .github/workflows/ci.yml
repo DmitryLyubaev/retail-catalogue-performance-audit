@@ -44,5 +44,6 @@ jobs:
         run: psql -h localhost -p 55445 -U rcpa -d postgres -f db/init/00-databases.sql
       - run: npm ci
       - run: npm run db:up
+      - run: npm run seed -- --catalogue both
       - run: npm run typecheck
       - run: npx vitest run

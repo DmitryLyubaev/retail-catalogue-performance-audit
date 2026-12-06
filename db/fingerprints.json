@@ -1,0 +1,46 @@
+{
+  "large": {
+    "categories": {
+      "rows": 21,
+      "md5": "71ae591250c6f98fe43c6b8c72ee8a48"
+    },
+    "stores": {
+      "rows": 12,
+      "md5": "703edf7323c9100ff0b5696e089f50cc"
+    },
+    "products": {
+      "rows": 30000,
+      "md5": "ed25fce5becdc6469545c4cd0f6a093f"
+    },
+    "variants": {
+      "rows": 119751,
+      "md5": "4fb6065f3b8c9202369ce7ba5a5a9056"
+    },
+    "stock": {
+      "rows": 1436967,
+      "md5": "645d7431ee44e2121db205bddbe53c06"
+    }
+  },
+  "small": {
+    "categories": {
+      "rows": 21,
+      "md5": "71ae591250c6f98fe43c6b8c72ee8a48"
+    },
+    "stores": {
+      "rows": 12,
+      "md5": "703edf7323c9100ff0b5696e089f50cc"
+    },
+    "products": {
+      "rows": 1500,
+      "md5": "b562ba62c984dd721a15cb95d6de5d6d"
+    },
+    "variants": {
+      "rows": 5924,
+      "md5": "20a1a9c80c3c3f7748649c5a1080dbb8"
+    },
+    "stock": {
+      "rows": 71043,
+      "md5": "ed01832eb963fc30e1c55dbc6127e2d0"
+    }
+  }
+}

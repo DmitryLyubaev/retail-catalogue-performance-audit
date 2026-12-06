@@ -14,7 +14,8 @@
     "db:up": "node scripts/db-up.mjs",
     "db:down": "node scripts/compose.mjs stop",
     "typecheck": "tsc -p tsconfig.json --noEmit",
-    "test:unit": "vitest run tests/unit"
+    "test:unit": "vitest run tests/unit",
+    "seed": "tsx scripts/seed.ts"
   },
   "devDependencies": {
     "@types/node": "^26.6.11",
