@@ -48,6 +48,8 @@ jobs:
       - run: npm run verify
       - run: npx playwright install --with-deps chromium
       - run: npm run test:e2e
+      - name: Audit harness smoke run (no timing assertions)
+        run: npm run audit -- --smoke --phase baseline
       - name: Upload Playwright report
         if: failure()
         uses: actions/upload-artifact@v4

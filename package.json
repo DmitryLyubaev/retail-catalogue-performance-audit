@@ -25,7 +25,8 @@
     "test:e2e": "npm run build:api && npm run build:web && playwright test",
     "dev": "concurrently -n api,web \"npm:dev:api\" \"npm:dev:web\"",
     "dev:api": "npm run build:shared && tsc -p apps/api/tsconfig.json && concurrently -n tsc,node \"tsc -w --preserveWatchOutput -p apps/api/tsconfig.json\" \"node --watch apps/api/dist/main.js\"",
-    "dev:web": "npm exec -w @rcpa/web vite"
+    "dev:web": "npm exec -w @rcpa/web vite",
+    "audit": "tsx scripts/audit.ts"
   },
   "devDependencies": {
     "@playwright/test": "^1.65.2",
