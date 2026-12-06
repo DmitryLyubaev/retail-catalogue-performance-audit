@@ -13,6 +13,11 @@ export function composeCommand() {
   throw new Error('docker is not available');
 }
 
+export function docker(args, opts = {}) {
+  const [cmd, prefix] = composeCommand();
+  return spawnSync(cmd, [...prefix.slice(0, -1), ...args], { cwd: root, encoding: 'utf8', ...opts });
+}
+
 export function compose(args, opts = {}) {
   const [cmd, prefix] = composeCommand();
   return spawnSync(cmd, [...prefix, ...args], { cwd: root, encoding: 'utf8', ...opts });

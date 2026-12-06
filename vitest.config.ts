@@ -12,6 +12,8 @@ export default defineConfig({
     projects: [
       { extends: true, test: { name: 'unit', include: ['tests/unit/**/*.test.ts'] } },
       { extends: true, test: { name: 'db', include: ['tests/db/**/*.test.ts'] } },
+      // Local only: needs the compose container (trace reads its logs). Not part of verify or CI.
+      { extends: true, test: { name: 'audit', include: ['tests/audit/**/*.test.ts'] } },
       {
         extends: true,
         test: {
