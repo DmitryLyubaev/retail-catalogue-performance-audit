@@ -13,7 +13,7 @@
   "scripts": {
     "db:up": "node scripts/db-up.mjs",
     "db:down": "node scripts/compose.mjs stop",
-    "typecheck": "tsc -p tsconfig.json --noEmit && tsc -p apps/api/tsconfig.json --noEmit && vue-tsc -p apps/web/tsconfig.json --noEmit",
+    "typecheck": "npm run build:shared && tsc -p tsconfig.json --noEmit && tsc -p apps/api/tsconfig.json --noEmit && vue-tsc -p apps/web/tsconfig.json --noEmit",
     "test:unit": "vitest run tests/unit",
     "seed": "tsx scripts/seed.ts",
     "build:shared": "npm run build -w @rcpa/shared",
