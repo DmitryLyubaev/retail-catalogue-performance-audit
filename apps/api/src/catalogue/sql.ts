@@ -2,7 +2,7 @@
 // Two queries per request (count, then page) mirror an ORM's find-and-count.
 import { CATEGORIES, type ProductQuery } from '@rcpa/shared';
 
-export const QUERY_VARIANTS = ['baseline'] as const;
+export const QUERY_VARIANTS = ['baseline', 'fixed'] as const;
 export type QueryVariant = (typeof QUERY_VARIANTS)[number];
 
 export interface SqlText {
@@ -11,11 +11,14 @@ export interface SqlText {
 }
 
 /**
- * The "available" condition on a stock row `s`.
+ * The "available" condition on a stock row `s`. Both select exactly the same rows.
  * baseline (lab: the slow original): arithmetic on the columns, which no index can match.
+ * fixed: the same comparison written to match the partial index
+ *        stock_available_variant_idx (db/fix/001_availability_indexes.up.sql).
  */
 const AVAILABLE_ROW: Record<QueryVariant, string> = {
   baseline: 's.on_hand - s.reserved > 0',
+  fixed: 's.on_hand > s.reserved',
 };
 
 function inStockExists(variant: QueryVariant): string {

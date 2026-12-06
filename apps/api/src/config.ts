@@ -11,7 +11,7 @@ export interface ApiConfig {
 export const CONFIG = Symbol('CONFIG');
 
 export function loadConfig(env: NodeJS.ProcessEnv): ApiConfig {
-  const catalogueQuery = env.CATALOGUE_QUERY ?? 'baseline';
+  const catalogueQuery = env.CATALOGUE_QUERY ?? 'fixed';
   if (!(QUERY_VARIANTS as readonly string[]).includes(catalogueQuery)) {
     throw new Error(`CATALOGUE_QUERY must be one of: ${QUERY_VARIANTS.join(', ')} (got ${catalogueQuery})`);
   }
