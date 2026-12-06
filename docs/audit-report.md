@@ -19,6 +19,14 @@ were running.
 > Sections 2–4 were written from the baseline measurements **before the fix existed**
 > (commit [`61711a7`](https://github.com/DmitryLyubaev/retail-catalogue-performance-audit/commit/61711a7)) and are unchanged apart from a pointer to section 5.
 > Sections 1, 5 and 6 were completed after the fix, and section 7 was updated.
+>
+> **Errata to sections 2–4**, found in review after the fix and left uncorrected in place:
+> - Section 2, "Cold cache or noise": the run was steadier at p95 than at its maximum. 3 of
+>   200 requests took over 1 s (maximum 1,206.0 ms,
+>   [`api-large-baseline.json`](../evidence/2026-12-06T1450-baseline/api-large-baseline.json)).
+>   The second baseline run's maximum was 752.8 ms (section 5).
+> - Section 4: "up to 164 pages" is the Footwear / In stock listing. The largest listing,
+>   all categories with all availability, has 1,250 pages, which strengthens the point.
 
 ## 1. Summary
 
@@ -188,8 +196,10 @@ whitespace, the production change is 13 lines:
   ```
 - **[`apps/api/src/catalogue/sql.ts`](../apps/api/src/catalogue/sql.ts)** adds the `fixed`
   query variant. The only difference in the SQL is the stock row condition, `s.on_hand > s.reserved`
-  instead of `s.on_hand - s.reserved > 0`, in both the count and the page query. The two
-  select exactly the same rows for integer columns.
+  instead of `s.on_hand - s.reserved > 0`, in both the count and the page query. Both
+  columns are `NOT NULL` integers, so the two select the same rows. The one difference is
+  that the subtraction can overflow and raise an error, which needs a negative value; the
+  seed has none.
 - **`apps/api/src/config.ts`** makes `fixed` the default. `CATALOGUE_QUERY=baseline`
   still runs the original query, so both phases come from one checkout.
 - Tests: [`tests/db/fixed-plan.test.ts`](../tests/db/fixed-plan.test.ts) fails if either fixed

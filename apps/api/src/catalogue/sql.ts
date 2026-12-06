@@ -11,7 +11,8 @@ export interface SqlText {
 }
 
 /**
- * The "available" condition on a stock row `s`. Both select exactly the same rows.
+ * The "available" condition on a stock row `s`. On these NOT NULL integer columns both select
+ * the same rows; only the baseline's subtraction can overflow, which needs a negative value.
  * baseline (lab: the slow original): arithmetic on the columns, which no index can match.
  * fixed: the same comparison written to match the partial index
  *        stock_available_variant_idx (db/fix/001_availability_indexes.up.sql).
