@@ -1,0 +1,41 @@
+/* request_id=plan */
+SELECT count(*)::int AS total
+FROM products p
+WHERE p.category_id = $1
+  AND EXISTS (SELECT 1 FROM variants v JOIN stock s ON s.variant_id = v.id
+               WHERE v.product_id = p.id AND s.on_hand - s.reserved > 0)
+
+-- values: [1]
+
+Aggregate  (cost=35945.57..35945.58 rows=1 width=4) (actual time=322.214..322.220 rows=1 loops=1)
+  Buffers: shared hit=8444
+  ->  Hash Join  (cost=35363.05..35935.61 rows=3981 width=0) (actual time=307.713..321.748 rows=3915 loops=1)
+        Hash Cond: (v.product_id = p.id)
+        Buffers: shared hit=8444
+        ->  HashAggregate  (cost=35119.77..35377.77 rows=25800 width=4) (actual time=306.438..313.715 rows=25322 loops=1)
+              Group Key: v.product_id
+              Batches: 1  Memory Usage: 1809kB
+              Buffers: shared hit=8416
+              ->  Hash Join  (cost=3342.40..33922.29 rows=478989 width=4) (actual time=40.413..255.998 rows=303961 loops=1)
+                    Hash Cond: (s.variant_id = v.id)
+                    Buffers: shared hit=8416
+                    ->  Seq Scan on stock s  (cost=0.00..29322.51 rows=478989 width=4) (actual time=0.012..138.998 rows=303961 loops=1)
+                          Filter: ((on_hand - reserved) > 0)
+                          Rows Removed by Filter: 1133006
+                          Buffers: shared hit=7768
+                    ->  Hash  (cost=1845.51..1845.51 rows=119751 width=8) (actual time=39.952..39.954 rows=119751 loops=1)
+                          Buckets: 131072  Batches: 1  Memory Usage: 5702kB
+                          Buffers: shared hit=648
+                          ->  Seq Scan on variants v  (cost=0.00..1845.51 rows=119751 width=8) (actual time=0.005..13.021 rows=119751 loops=1)
+                                Buffers: shared hit=648
+        ->  Hash  (cost=185.42..185.42 rows=4629 width=4) (actual time=1.229..1.230 rows=4629 loops=1)
+              Buckets: 8192  Batches: 1  Memory Usage: 227kB
+              Buffers: shared hit=28
+              ->  Index Only Scan using products_category_name_id_idx on products p  (cost=0.41..185.42 rows=4629 width=4) (actual time=0.030..0.606 rows=4629 loops=1)
+                    Index Cond: (category_id = 1)
+                    Heap Fetches: 0
+                    Buffers: shared hit=28
+Planning:
+  Buffers: shared hit=306
+Planning Time: 2.684 ms
+Execution Time: 323.798 ms

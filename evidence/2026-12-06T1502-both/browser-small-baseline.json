@@ -1,0 +1,472 @@
+{
+  "samples": [
+    {
+      "requestMs": 50.5,
+      "renderedMs": 80.19999998807907,
+      "transferSize": 7542,
+      "encodedBodySize": 7242,
+      "serverTiming": {
+        "db-count": 13.87,
+        "db-page": 19.301,
+        "serialize": 0.026,
+        "total": 33.36
+      },
+      "apiRequests": 1,
+      "requestId": "275b3bc7-d446-4c8e-a381-5466af755ca7"
+    },
+    {
+      "requestMs": 53.19999998807907,
+      "renderedMs": 81,
+      "transferSize": 7542,
+      "encodedBodySize": 7242,
+      "serverTiming": {
+        "db-count": 12.023,
+        "db-page": 24.755,
+        "serialize": 0.023,
+        "total": 36.97
+      },
+      "apiRequests": 1,
+      "requestId": "0ef73614-4b86-4aef-ad50-29867bf1df0c"
+    },
+    {
+      "requestMs": 42.40000003576279,
+      "renderedMs": 72.10000002384186,
+      "transferSize": 7542,
+      "encodedBodySize": 7242,
+      "serverTiming": {
+        "db-count": 12.347,
+        "db-page": 14.939,
+        "serialize": 0.024,
+        "total": 27.463
+      },
+      "apiRequests": 1,
+      "requestId": "a17682f9-dce7-426b-a1f1-cd14df0081ad"
+    },
+    {
+      "requestMs": 53.5,
+      "renderedMs": 79.5,
+      "transferSize": 7542,
+      "encodedBodySize": 7242,
+      "serverTiming": {
+        "db-count": 25.483,
+        "db-page": 11.166,
+        "serialize": 0.024,
+        "total": 36.866
+      },
+      "apiRequests": 1,
+      "requestId": "ba5a3692-8f96-4ebb-b829-adf98b049e11"
+    },
+    {
+      "requestMs": 56.30000001192093,
+      "renderedMs": 81.90000003576279,
+      "transferSize": 7542,
+      "encodedBodySize": 7242,
+      "serverTiming": {
+        "db-count": 21.267,
+        "db-page": 16.571,
+        "serialize": 0.023,
+        "total": 38.038
+      },
+      "apiRequests": 1,
+      "requestId": "47c2df68-e2e8-4489-9074-f9a18257abd9"
+    },
+    {
+      "requestMs": 47.89999997615814,
+      "renderedMs": 77.40000003576279,
+      "transferSize": 7542,
+      "encodedBodySize": 7242,
+      "serverTiming": {
+        "db-count": 12.349,
+        "db-page": 17.348,
+        "serialize": 0.023,
+        "total": 29.891
+      },
+      "apiRequests": 1,
+      "requestId": "b8363872-2f84-4f7a-b961-560ee5cff39e"
+    },
+    {
+      "requestMs": 44,
+      "renderedMs": 73.89999997615814,
+      "transferSize": 7542,
+      "encodedBodySize": 7242,
+      "serverTiming": {
+        "db-count": 11.623,
+        "db-page": 15.691,
+        "serialize": 0.023,
+        "total": 27.565
+      },
+      "apiRequests": 1,
+      "requestId": "fafed1e4-94b1-4e76-9f7b-aed5fb5f26b1"
+    },
+    {
+      "requestMs": 55.59999996423721,
+      "renderedMs": 88.89999997615814,
+      "transferSize": 7542,
+      "encodedBodySize": 7242,
+      "serverTiming": {
+        "db-count": 20.277,
+        "db-page": 15.678,
+        "serialize": 0.03,
+        "total": 36.204
+      },
+      "apiRequests": 1,
+      "requestId": "19bb8ff5-a12b-41cc-be59-cceb6754cb12"
+    },
+    {
+      "requestMs": 45,
+      "renderedMs": 77.89999997615814,
+      "transferSize": 7542,
+      "encodedBodySize": 7242,
+      "serverTiming": {
+        "db-count": 11.399,
+        "db-page": 16.69,
+        "serialize": 0.023,
+        "total": 28.29
+      },
+      "apiRequests": 1,
+      "requestId": "c7b389a4-0a3b-4fc7-bda9-d93910c9c5f5"
+    },
+    {
+      "requestMs": 44,
+      "renderedMs": 68.30000001192093,
+      "transferSize": 7542,
+      "encodedBodySize": 7242,
+      "serverTiming": {
+        "db-count": 12.214,
+        "db-page": 14.226,
+        "serialize": 0.025,
+        "total": 26.67
+      },
+      "apiRequests": 1,
+      "requestId": "fe5b1b0e-d73e-424b-8df8-4d2499c92f7f"
+    },
+    {
+      "requestMs": 45.700000047683716,
+      "renderedMs": 70.69999998807907,
+      "transferSize": 7542,
+      "encodedBodySize": 7242,
+      "serverTiming": {
+        "db-count": 12.156,
+        "db-page": 18.462,
+        "serialize": 0.025,
+        "total": 30.805
+      },
+      "apiRequests": 1,
+      "requestId": "8a308e57-a413-43f7-a009-7f7abaf3b918"
+    },
+    {
+      "requestMs": 46.30000001192093,
+      "renderedMs": 82.60000002384186,
+      "transferSize": 7542,
+      "encodedBodySize": 7242,
+      "serverTiming": {
+        "db-count": 13.689,
+        "db-page": 14.505,
+        "serialize": 0.023,
+        "total": 28.441
+      },
+      "apiRequests": 1,
+      "requestId": "a10f1bf9-8708-4bd8-807d-54a6b6d0ae07"
+    },
+    {
+      "requestMs": 47.80000001192093,
+      "renderedMs": 77,
+      "transferSize": 7542,
+      "encodedBodySize": 7242,
+      "serverTiming": {
+        "db-count": 15.114,
+        "db-page": 16.005,
+        "serialize": 0.023,
+        "total": 31.357
+      },
+      "apiRequests": 1,
+      "requestId": "2230e3eb-e36e-4ba4-99fc-51f4bdc68386"
+    },
+    {
+      "requestMs": 41.30000001192093,
+      "renderedMs": 72.5,
+      "transferSize": 7542,
+      "encodedBodySize": 7242,
+      "serverTiming": {
+        "db-count": 11.79,
+        "db-page": 13.801,
+        "serialize": 0.036,
+        "total": 25.791
+      },
+      "apiRequests": 1,
+      "requestId": "fee36bc3-bf87-463b-9346-2fce624bc39a"
+    },
+    {
+      "requestMs": 43.60000002384186,
+      "renderedMs": 69.89999997615814,
+      "transferSize": 7542,
+      "encodedBodySize": 7242,
+      "serverTiming": {
+        "db-count": 12.943,
+        "db-page": 15.005,
+        "serialize": 0.023,
+        "total": 28.149
+      },
+      "apiRequests": 1,
+      "requestId": "aa1a328e-db06-4516-b14d-12ad4a97ca1f"
+    },
+    {
+      "requestMs": 45.10000002384186,
+      "renderedMs": 74.10000002384186,
+      "transferSize": 7542,
+      "encodedBodySize": 7242,
+      "serverTiming": {
+        "db-count": 17.975,
+        "db-page": 10.63,
+        "serialize": 0.023,
+        "total": 28.782
+      },
+      "apiRequests": 1,
+      "requestId": "5790e9c8-ac6d-4456-9993-f7679ae792a7"
+    },
+    {
+      "requestMs": 50.39999997615814,
+      "renderedMs": 77.5,
+      "transferSize": 7542,
+      "encodedBodySize": 7242,
+      "serverTiming": {
+        "db-count": 23.549,
+        "db-page": 10.95,
+        "serialize": 0.065,
+        "total": 34.753
+      },
+      "apiRequests": 1,
+      "requestId": "dc80080f-13c6-4338-8ebf-7d2130c504a6"
+    },
+    {
+      "requestMs": 43.5,
+      "renderedMs": 71.5,
+      "transferSize": 7542,
+      "encodedBodySize": 7242,
+      "serverTiming": {
+        "db-count": 13.036,
+        "db-page": 13.274,
+        "serialize": 0.033,
+        "total": 26.565
+      },
+      "apiRequests": 1,
+      "requestId": "f46bff9c-1e94-41ea-bfbd-f9d57650e90e"
+    },
+    {
+      "requestMs": 44.60000002384186,
+      "renderedMs": 68.59999996423721,
+      "transferSize": 7542,
+      "encodedBodySize": 7242,
+      "serverTiming": {
+        "db-count": 13.906,
+        "db-page": 12.8,
+        "serialize": 0.032,
+        "total": 26.956
+      },
+      "apiRequests": 1,
+      "requestId": "3b37b216-b4e9-4d6b-b042-1a2d3a5dbf26"
+    },
+    {
+      "requestMs": 41.90000003576279,
+      "renderedMs": 66.5,
+      "transferSize": 7542,
+      "encodedBodySize": 7242,
+      "serverTiming": {
+        "db-count": 12.847,
+        "db-page": 12.451,
+        "serialize": 0.022,
+        "total": 25.608
+      },
+      "apiRequests": 1,
+      "requestId": "a5fb1ab6-f3f5-4af7-938b-4887c4bf505b"
+    },
+    {
+      "requestMs": 46.30000001192093,
+      "renderedMs": 71.19999998807907,
+      "transferSize": 7542,
+      "encodedBodySize": 7242,
+      "serverTiming": {
+        "db-count": 13.522,
+        "db-page": 16.182,
+        "serialize": 0.032,
+        "total": 29.898
+      },
+      "apiRequests": 1,
+      "requestId": "faa448a6-cbd6-442a-bb71-f744cc02eeec"
+    },
+    {
+      "requestMs": 47.5,
+      "renderedMs": 78.39999997615814,
+      "transferSize": 7542,
+      "encodedBodySize": 7242,
+      "serverTiming": {
+        "db-count": 13.67,
+        "db-page": 16.15,
+        "serialize": 0.033,
+        "total": 30.163
+      },
+      "apiRequests": 1,
+      "requestId": "44052250-ee9b-4ea1-961f-f333a9605bc3"
+    },
+    {
+      "requestMs": 47.60000002384186,
+      "renderedMs": 78.80000001192093,
+      "transferSize": 7542,
+      "encodedBodySize": 7242,
+      "serverTiming": {
+        "db-count": 12.735,
+        "db-page": 18.542,
+        "serialize": 0.023,
+        "total": 31.5
+      },
+      "apiRequests": 1,
+      "requestId": "bb36c806-fcbd-4f61-a552-6d96e6349a73"
+    },
+    {
+      "requestMs": 46.5,
+      "renderedMs": 73.90000003576279,
+      "transferSize": 7542,
+      "encodedBodySize": 7242,
+      "serverTiming": {
+        "db-count": 18.347,
+        "db-page": 11.931,
+        "serialize": 0.032,
+        "total": 30.473
+      },
+      "apiRequests": 1,
+      "requestId": "7b46a065-359e-4635-adf6-909358331406"
+    },
+    {
+      "requestMs": 55.69999998807907,
+      "renderedMs": 85.10000002384186,
+      "transferSize": 7542,
+      "encodedBodySize": 7242,
+      "serverTiming": {
+        "db-count": 18.662,
+        "db-page": 19.557,
+        "serialize": 0.04,
+        "total": 38.435
+      },
+      "apiRequests": 1,
+      "requestId": "4a3edaa2-87f9-456f-807b-7072ab870f66"
+    },
+    {
+      "requestMs": 53.799999952316284,
+      "renderedMs": 85.59999996423721,
+      "transferSize": 7542,
+      "encodedBodySize": 7242,
+      "serverTiming": {
+        "db-count": 14.031,
+        "db-page": 22.587,
+        "serialize": 0.04,
+        "total": 36.852
+      },
+      "apiRequests": 1,
+      "requestId": "923283a2-a25d-4b3a-8533-a8609ccf1205"
+    },
+    {
+      "requestMs": 48.39999997615814,
+      "renderedMs": 81.30000001192093,
+      "transferSize": 7542,
+      "encodedBodySize": 7242,
+      "serverTiming": {
+        "db-count": 18.086,
+        "db-page": 13.274,
+        "serialize": 0.023,
+        "total": 31.622
+      },
+      "apiRequests": 1,
+      "requestId": "b61fc2fd-699c-46ee-9499-68e4a4bf4a13"
+    },
+    {
+      "requestMs": 42.80000001192093,
+      "renderedMs": 70.59999996423721,
+      "transferSize": 7542,
+      "encodedBodySize": 7242,
+      "serverTiming": {
+        "db-count": 12.063,
+        "db-page": 15.74,
+        "serialize": 0.027,
+        "total": 27.998
+      },
+      "apiRequests": 1,
+      "requestId": "63b18486-ae80-4f89-b248-9d0e64f411df"
+    },
+    {
+      "requestMs": 45.19999998807907,
+      "renderedMs": 73.89999997615814,
+      "transferSize": 7542,
+      "encodedBodySize": 7242,
+      "serverTiming": {
+        "db-count": 12.244,
+        "db-page": 14.875,
+        "serialize": 0.025,
+        "total": 27.32
+      },
+      "apiRequests": 1,
+      "requestId": "aba0da9a-58ed-4e3e-9eea-7fac1d2b3678"
+    },
+    {
+      "requestMs": 46.80000001192093,
+      "renderedMs": 73.70000004768372,
+      "transferSize": 7542,
+      "encodedBodySize": 7242,
+      "serverTiming": {
+        "db-count": 16.897,
+        "db-page": 14.01,
+        "serialize": 0.023,
+        "total": 31.079
+      },
+      "apiRequests": 1,
+      "requestId": "177aa6e5-893e-460a-8325-56d1bbd51f01"
+    }
+  ],
+  "request": {
+    "n": 30,
+    "p50": 46.30000001192093,
+    "p95": 55.69999998807907,
+    "min": 41.30000001192093,
+    "max": 56.30000001192093
+  },
+  "rendered": {
+    "n": 30,
+    "p50": 74.10000002384186,
+    "p95": 85.59999996423721,
+    "min": 66.5,
+    "max": 88.89999997615814
+  },
+  "apiRequestsPerLoad": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "transferBytes": 7542,
+  "encodedBodyBytes": 7242
+}

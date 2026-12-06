@@ -1,0 +1,31 @@
+{
+  "requestId": "8336df55-04be-4656-8107-8ef5fca4b598",
+  "browser": {
+    "requestMs": 582,
+    "renderedMs": 661.6999999880791,
+    "transferSize": 7591,
+    "encodedBodySize": 7291,
+    "serverTiming": {
+      "db-count": 282.755,
+      "db-page": 267.113,
+      "serialize": 0.032,
+      "total": 564.83
+    },
+    "apiRequests": 1,
+    "requestId": "8336df55-04be-4656-8107-8ef5fca4b598"
+  },
+  "serverTiming": {
+    "db-count": 282.755,
+    "db-page": 267.113,
+    "serialize": 0.032,
+    "total": 564.83
+  },
+  "pgLogLines": [
+    "2026-12-06 05:05:08.626 UTC [11227] LOG:  duration: 1.778 ms  parse <unnamed>: /* request_id=8336df55-04be-4656-8107-8ef5fca4b598 */",
+    "2026-12-06 05:05:08.630 UTC [11227] LOG:  duration: 3.093 ms  bind <unnamed>: /* request_id=8336df55-04be-4656-8107-8ef5fca4b598 */",
+    "2026-12-06 05:05:08.905 UTC [11227] LOG:  duration: 275.516 ms  execute <unnamed>: /* request_id=8336df55-04be-4656-8107-8ef5fca4b598 */",
+    "2026-12-06 05:05:08.908 UTC [11227] LOG:  duration: 1.043 ms  parse <unnamed>: /* request_id=8336df55-04be-4656-8107-8ef5fca4b598 */",
+    "2026-12-06 05:05:08.910 UTC [11227] LOG:  duration: 2.064 ms  bind <unnamed>: /* request_id=8336df55-04be-4656-8107-8ef5fca4b598 */",
+    "2026-12-06 05:05:09.172 UTC [11227] LOG:  duration: 260.956 ms  execute <unnamed>: /* request_id=8336df55-04be-4656-8107-8ef5fca4b598 */"
+  ]
+}

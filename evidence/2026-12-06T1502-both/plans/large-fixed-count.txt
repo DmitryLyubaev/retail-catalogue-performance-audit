@@ -1,0 +1,30 @@
+/* request_id=plan */
+SELECT count(*)::int AS total
+FROM products p
+WHERE p.category_id = $1
+  AND EXISTS (SELECT 1 FROM variants v JOIN stock s ON s.variant_id = v.id
+               WHERE v.product_id = p.id AND s.on_hand > s.reserved)
+
+-- values: [1]
+
+Aggregate  (cost=7020.94..7020.95 rows=1 width=4) (actual time=24.463..24.464 rows=1 loops=1)
+  Buffers: shared hit=34201
+  ->  Nested Loop Semi Join  (cost=1.13..7010.98 rows=3986 width=0) (actual time=0.065..23.883 rows=3915 loops=1)
+        Buffers: shared hit=34201
+        ->  Index Only Scan using products_category_name_id_idx on products p  (cost=0.41..185.42 rows=4629 width=4) (actual time=0.024..0.644 rows=4629 loops=1)
+              Index Cond: (category_id = 1)
+              Heap Fetches: 0
+              Buffers: shared hit=28
+        ->  Nested Loop  (cost=0.71..3.86 rows=20 width=4) (actual time=0.005..0.005 rows=1 loops=4629)
+              Buffers: shared hit=34173
+              ->  Index Scan using variants_product_id_idx on variants v  (cost=0.29..1.11 rows=5 width=8) (actual time=0.002..0.002 rows=1 loops=4629)
+                    Index Cond: (product_id = p.id)
+                    Buffers: shared hit=13895
+              ->  Index Only Scan using stock_available_variant_idx on stock s  (cost=0.42..0.51 rows=4 width=4) (actual time=0.002..0.002 rows=1 loops=6759)
+                    Index Cond: (variant_id = v.id)
+                    Heap Fetches: 0
+                    Buffers: shared hit=20278
+Planning:
+  Buffers: shared hit=302
+Planning Time: 3.686 ms
+Execution Time: 24.562 ms

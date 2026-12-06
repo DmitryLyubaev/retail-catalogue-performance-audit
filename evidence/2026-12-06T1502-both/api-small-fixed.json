@@ -1,0 +1,2047 @@
+{
+  "samples": [
+    {
+      "wallMs": 11.800300000002608,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 3.002,
+        "db-page": 2.348,
+        "serialize": 0.025,
+        "total": 5.526
+      }
+    },
+    {
+      "wallMs": 12.216100000019651,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.583,
+        "db-page": 2.448,
+        "serialize": 0.055,
+        "total": 5.289
+      }
+    },
+    {
+      "wallMs": 11.46899999998277,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.484,
+        "db-page": 1.927,
+        "serialize": 0.024,
+        "total": 4.566
+      }
+    },
+    {
+      "wallMs": 11.31329999997979,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.563,
+        "db-page": 2.217,
+        "serialize": 0.025,
+        "total": 4.992
+      }
+    },
+    {
+      "wallMs": 12.872999999963213,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 4.517,
+        "db-page": 2.155,
+        "serialize": 0.025,
+        "total": 6.886
+      }
+    },
+    {
+      "wallMs": 12.03159999998752,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.729,
+        "db-page": 2.323,
+        "serialize": 0.025,
+        "total": 5.237
+      }
+    },
+    {
+      "wallMs": 12.083199999993667,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.57,
+        "db-page": 1.967,
+        "serialize": 0.024,
+        "total": 4.711
+      }
+    },
+    {
+      "wallMs": 11.45539999997709,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.657,
+        "db-page": 2.113,
+        "serialize": 0.023,
+        "total": 4.94
+      }
+    },
+    {
+      "wallMs": 11.116499999945518,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.514,
+        "db-page": 2.072,
+        "serialize": 0.024,
+        "total": 4.788
+      }
+    },
+    {
+      "wallMs": 11.684300000022631,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.591,
+        "db-page": 2.253,
+        "serialize": 0.024,
+        "total": 5.017
+      }
+    },
+    {
+      "wallMs": 11.867499999993015,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.554,
+        "db-page": 2.106,
+        "serialize": 0.024,
+        "total": 4.834
+      }
+    },
+    {
+      "wallMs": 10.962700000032783,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.539,
+        "db-page": 1.957,
+        "serialize": 0.027,
+        "total": 4.652
+      }
+    },
+    {
+      "wallMs": 11.50059999997029,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.773,
+        "db-page": 2.048,
+        "serialize": 0.036,
+        "total": 4.992
+      }
+    },
+    {
+      "wallMs": 11.07570000004489,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.449,
+        "db-page": 2.254,
+        "serialize": 0.037,
+        "total": 4.896
+      }
+    },
+    {
+      "wallMs": 10.820599999977276,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.466,
+        "db-page": 1.968,
+        "serialize": 0.025,
+        "total": 4.592
+      }
+    },
+    {
+      "wallMs": 11.4710999999661,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.451,
+        "db-page": 1.838,
+        "serialize": 0.045,
+        "total": 4.474
+      }
+    },
+    {
+      "wallMs": 10.903499999956694,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.41,
+        "db-page": 2.096,
+        "serialize": 0.025,
+        "total": 4.68
+      }
+    },
+    {
+      "wallMs": 11.784400000004098,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.479,
+        "db-page": 2.005,
+        "serialize": 0.023,
+        "total": 4.693
+      }
+    },
+    {
+      "wallMs": 13.259999999951106,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.534,
+        "db-page": 3.545,
+        "serialize": 0.026,
+        "total": 6.268
+      }
+    },
+    {
+      "wallMs": 14.58009999996284,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 5.062,
+        "db-page": 2.125,
+        "serialize": 0.023,
+        "total": 7.359
+      }
+    },
+    {
+      "wallMs": 10.742000000027474,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.438,
+        "db-page": 2.047,
+        "serialize": 0.024,
+        "total": 4.645
+      }
+    },
+    {
+      "wallMs": 10.820500000030734,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.566,
+        "db-page": 2.055,
+        "serialize": 0.024,
+        "total": 4.787
+      }
+    },
+    {
+      "wallMs": 10.895799999998417,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.434,
+        "db-page": 2.03,
+        "serialize": 0.061,
+        "total": 4.686
+      }
+    },
+    {
+      "wallMs": 10.519499999994878,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.361,
+        "db-page": 2.035,
+        "serialize": 0.024,
+        "total": 4.568
+      }
+    },
+    {
+      "wallMs": 10.537200000020675,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.429,
+        "db-page": 1.942,
+        "serialize": 0.024,
+        "total": 4.542
+      }
+    },
+    {
+      "wallMs": 10.598399999958929,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.395,
+        "db-page": 1.826,
+        "serialize": 0.023,
+        "total": 4.374
+      }
+    },
+    {
+      "wallMs": 10.63880000001518,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.435,
+        "db-page": 2.076,
+        "serialize": 0.031,
+        "total": 4.677
+      }
+    },
+    {
+      "wallMs": 10.532200000016019,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.521,
+        "db-page": 1.959,
+        "serialize": 0.028,
+        "total": 4.752
+      }
+    },
+    {
+      "wallMs": 10.827999999979511,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.462,
+        "db-page": 1.82,
+        "serialize": 0.027,
+        "total": 4.451
+      }
+    },
+    {
+      "wallMs": 10.845900000014808,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.379,
+        "db-page": 1.993,
+        "serialize": 0.024,
+        "total": 4.53
+      }
+    },
+    {
+      "wallMs": 10.71530000003986,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.349,
+        "db-page": 2.025,
+        "serialize": 0.042,
+        "total": 4.552
+      }
+    },
+    {
+      "wallMs": 11.085699999995995,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.426,
+        "db-page": 2.556,
+        "serialize": 0.024,
+        "total": 5.155
+      }
+    },
+    {
+      "wallMs": 10.885799999989104,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.507,
+        "db-page": 2.033,
+        "serialize": 0.037,
+        "total": 4.727
+      }
+    },
+    {
+      "wallMs": 10.58119999995688,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.463,
+        "db-page": 1.922,
+        "serialize": 0.028,
+        "total": 4.584
+      }
+    },
+    {
+      "wallMs": 11.55950000003213,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 3.101,
+        "db-page": 2.333,
+        "serialize": 0.032,
+        "total": 5.618
+      }
+    },
+    {
+      "wallMs": 10.502299999992829,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.475,
+        "db-page": 1.96,
+        "serialize": 0.025,
+        "total": 4.609
+      }
+    },
+    {
+      "wallMs": 10.71710000000894,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.417,
+        "db-page": 2.011,
+        "serialize": 0.04,
+        "total": 4.633
+      }
+    },
+    {
+      "wallMs": 12.800400000007357,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 3.28,
+        "db-page": 2.177,
+        "serialize": 0.023,
+        "total": 5.623
+      }
+    },
+    {
+      "wallMs": 11.607699999993201,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.531,
+        "db-page": 2.052,
+        "serialize": 0.025,
+        "total": 4.748
+      }
+    },
+    {
+      "wallMs": 13.634100000024773,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 4.163,
+        "db-page": 2.145,
+        "serialize": 0.024,
+        "total": 6.483
+      }
+    },
+    {
+      "wallMs": 11.964199999987613,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.563,
+        "db-page": 2.091,
+        "serialize": 0.063,
+        "total": 4.87
+      }
+    },
+    {
+      "wallMs": 14.778999999980442,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.745,
+        "db-page": 3.808,
+        "serialize": 0.095,
+        "total": 6.82
+      }
+    },
+    {
+      "wallMs": 16.50239999999758,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 3.459,
+        "db-page": 4.262,
+        "serialize": 0.041,
+        "total": 7.939
+      }
+    },
+    {
+      "wallMs": 12.770900000003166,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.528,
+        "db-page": 2.128,
+        "serialize": 0.024,
+        "total": 4.83
+      }
+    },
+    {
+      "wallMs": 15.695000000006985,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 3.216,
+        "db-page": 3.746,
+        "serialize": 0.023,
+        "total": 7.122
+      }
+    },
+    {
+      "wallMs": 13.167099999962375,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.677,
+        "db-page": 2.492,
+        "serialize": 0.057,
+        "total": 5.393
+      }
+    },
+    {
+      "wallMs": 15.646300000022165,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 5.723,
+        "db-page": 3.078,
+        "serialize": 0.024,
+        "total": 9.068
+      }
+    },
+    {
+      "wallMs": 11.155399999988731,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.676,
+        "db-page": 1.998,
+        "serialize": 0.029,
+        "total": 4.839
+      }
+    },
+    {
+      "wallMs": 10.868900000001304,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.568,
+        "db-page": 2.119,
+        "serialize": 0.023,
+        "total": 4.86
+      }
+    },
+    {
+      "wallMs": 11.664199999999255,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.394,
+        "db-page": 2.097,
+        "serialize": 0.059,
+        "total": 4.694
+      }
+    },
+    {
+      "wallMs": 10.543799999984913,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.458,
+        "db-page": 1.953,
+        "serialize": 0.023,
+        "total": 4.617
+      }
+    },
+    {
+      "wallMs": 10.603000000002794,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.525,
+        "db-page": 1.912,
+        "serialize": 0.023,
+        "total": 4.638
+      }
+    },
+    {
+      "wallMs": 10.743900000001304,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.456,
+        "db-page": 1.89,
+        "serialize": 0.024,
+        "total": 4.508
+      }
+    },
+    {
+      "wallMs": 10.448399999993853,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.383,
+        "db-page": 2.02,
+        "serialize": 0.023,
+        "total": 4.559
+      }
+    },
+    {
+      "wallMs": 11.206300000019837,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.572,
+        "db-page": 2.316,
+        "serialize": 0.024,
+        "total": 5.103
+      }
+    },
+    {
+      "wallMs": 11.191599999961909,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.498,
+        "db-page": 1.884,
+        "serialize": 0.024,
+        "total": 4.538
+      }
+    },
+    {
+      "wallMs": 10.632600000011735,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.484,
+        "db-page": 1.87,
+        "serialize": 0.024,
+        "total": 4.511
+      }
+    },
+    {
+      "wallMs": 10.383600000001024,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.372,
+        "db-page": 1.968,
+        "serialize": 0.024,
+        "total": 4.499
+      }
+    },
+    {
+      "wallMs": 10.360500000009779,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.422,
+        "db-page": 1.907,
+        "serialize": 0.024,
+        "total": 4.481
+      }
+    },
+    {
+      "wallMs": 11.221900000004098,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.407,
+        "db-page": 1.986,
+        "serialize": 0.024,
+        "total": 4.565
+      }
+    },
+    {
+      "wallMs": 12.042399999976624,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.898,
+        "db-page": 1.983,
+        "serialize": 0.023,
+        "total": 5.042
+      }
+    },
+    {
+      "wallMs": 11.29879999998957,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.821,
+        "db-page": 2.039,
+        "serialize": 0.024,
+        "total": 5.023
+      }
+    },
+    {
+      "wallMs": 10.730600000009872,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.414,
+        "db-page": 1.91,
+        "serialize": 0.023,
+        "total": 4.479
+      }
+    },
+    {
+      "wallMs": 10.703000000037719,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.499,
+        "db-page": 1.903,
+        "serialize": 0.028,
+        "total": 4.564
+      }
+    },
+    {
+      "wallMs": 11.184699999983422,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.472,
+        "db-page": 1.988,
+        "serialize": 0.024,
+        "total": 4.629
+      }
+    },
+    {
+      "wallMs": 10.858800000045449,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.424,
+        "db-page": 2.369,
+        "serialize": 0.024,
+        "total": 4.951
+      }
+    },
+    {
+      "wallMs": 10.567799999960698,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.427,
+        "db-page": 1.922,
+        "serialize": 0.023,
+        "total": 4.505
+      }
+    },
+    {
+      "wallMs": 11.459299999987707,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.398,
+        "db-page": 2.696,
+        "serialize": 0.023,
+        "total": 5.252
+      }
+    },
+    {
+      "wallMs": 10.865500000014435,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.734,
+        "db-page": 1.949,
+        "serialize": 0.024,
+        "total": 4.864
+      }
+    },
+    {
+      "wallMs": 10.581599999975879,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.354,
+        "db-page": 1.98,
+        "serialize": 0.023,
+        "total": 4.49
+      }
+    },
+    {
+      "wallMs": 10.241199999989476,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.387,
+        "db-page": 1.837,
+        "serialize": 0.023,
+        "total": 4.383
+      }
+    },
+    {
+      "wallMs": 10.916599999996834,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.595,
+        "db-page": 2.117,
+        "serialize": 0.023,
+        "total": 4.925
+      }
+    },
+    {
+      "wallMs": 10.445500000030734,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.404,
+        "db-page": 2.019,
+        "serialize": 0.036,
+        "total": 4.593
+      }
+    },
+    {
+      "wallMs": 10.893800000019837,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.434,
+        "db-page": 2.038,
+        "serialize": 0.038,
+        "total": 4.641
+      }
+    },
+    {
+      "wallMs": 10.777799999981653,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.571,
+        "db-page": 1.886,
+        "serialize": 0.023,
+        "total": 4.624
+      }
+    },
+    {
+      "wallMs": 10.474500000011176,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.384,
+        "db-page": 1.986,
+        "serialize": 0.023,
+        "total": 4.529
+      }
+    },
+    {
+      "wallMs": 10.649900000018533,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.429,
+        "db-page": 1.926,
+        "serialize": 0.024,
+        "total": 4.517
+      }
+    },
+    {
+      "wallMs": 10.632400000002235,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.523,
+        "db-page": 1.895,
+        "serialize": 0.023,
+        "total": 4.58
+      }
+    },
+    {
+      "wallMs": 11.84429999999702,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.419,
+        "db-page": 2.471,
+        "serialize": 0.024,
+        "total": 5.046
+      }
+    },
+    {
+      "wallMs": 11.188800000003539,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.456,
+        "db-page": 1.952,
+        "serialize": 0.025,
+        "total": 4.57
+      }
+    },
+    {
+      "wallMs": 10.765600000042468,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.548,
+        "db-page": 2.069,
+        "serialize": 0.027,
+        "total": 4.779
+      }
+    },
+    {
+      "wallMs": 10.942800000018906,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.8,
+        "db-page": 1.966,
+        "serialize": 0.023,
+        "total": 4.923
+      }
+    },
+    {
+      "wallMs": 10.678200000023935,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.451,
+        "db-page": 1.897,
+        "serialize": 0.023,
+        "total": 4.505
+      }
+    },
+    {
+      "wallMs": 11.121799999964423,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.34,
+        "db-page": 2.102,
+        "serialize": 0.058,
+        "total": 4.657
+      }
+    },
+    {
+      "wallMs": 12.606499999994412,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.493,
+        "db-page": 3.833,
+        "serialize": 0.023,
+        "total": 6.529
+      }
+    },
+    {
+      "wallMs": 10.845800000010058,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.425,
+        "db-page": 2.282,
+        "serialize": 0.023,
+        "total": 4.868
+      }
+    },
+    {
+      "wallMs": 10.603100000007544,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.454,
+        "db-page": 1.904,
+        "serialize": 0.023,
+        "total": 4.514
+      }
+    },
+    {
+      "wallMs": 10.834499999997206,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.419,
+        "db-page": 2.181,
+        "serialize": 0.023,
+        "total": 4.755
+      }
+    },
+    {
+      "wallMs": 11.271000000007916,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.884,
+        "db-page": 2.078,
+        "serialize": 0.024,
+        "total": 5.122
+      }
+    },
+    {
+      "wallMs": 12.898700000019744,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 4.831,
+        "db-page": 2.157,
+        "serialize": 0.023,
+        "total": 7.146
+      }
+    },
+    {
+      "wallMs": 10.794400000013411,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.38,
+        "db-page": 1.991,
+        "serialize": 0.024,
+        "total": 4.528
+      }
+    },
+    {
+      "wallMs": 10.576799999980722,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.395,
+        "db-page": 1.86,
+        "serialize": 0.023,
+        "total": 4.413
+      }
+    },
+    {
+      "wallMs": 11.777500000025611,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 3.373,
+        "db-page": 2.09,
+        "serialize": 0.024,
+        "total": 5.619
+      }
+    },
+    {
+      "wallMs": 10.769800000009127,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.374,
+        "db-page": 1.921,
+        "serialize": 0.023,
+        "total": 4.451
+      }
+    },
+    {
+      "wallMs": 10.421199999982491,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.351,
+        "db-page": 1.91,
+        "serialize": 0.024,
+        "total": 4.417
+      }
+    },
+    {
+      "wallMs": 10.270499999984168,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.507,
+        "db-page": 1.845,
+        "serialize": 0.023,
+        "total": 4.506
+      }
+    },
+    {
+      "wallMs": 10.702599999960512,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.482,
+        "db-page": 2.061,
+        "serialize": 0.023,
+        "total": 4.703
+      }
+    },
+    {
+      "wallMs": 10.585000000020955,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.388,
+        "db-page": 2.076,
+        "serialize": 0.062,
+        "total": 4.668
+      }
+    },
+    {
+      "wallMs": 10.44059999997262,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.436,
+        "db-page": 1.875,
+        "serialize": 0.024,
+        "total": 4.467
+      }
+    },
+    {
+      "wallMs": 10.757199999992736,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.466,
+        "db-page": 2.204,
+        "serialize": 0.024,
+        "total": 4.825
+      }
+    },
+    {
+      "wallMs": 10.44049999996787,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.321,
+        "db-page": 1.89,
+        "serialize": 0.028,
+        "total": 4.368
+      }
+    },
+    {
+      "wallMs": 10.630500000028405,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.478,
+        "db-page": 1.849,
+        "serialize": 0.026,
+        "total": 4.487
+      }
+    },
+    {
+      "wallMs": 12.60800000000745,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.451,
+        "db-page": 2.97,
+        "serialize": 0.05,
+        "total": 5.64
+      }
+    },
+    {
+      "wallMs": 10.736900000018068,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.439,
+        "db-page": 1.941,
+        "serialize": 0.024,
+        "total": 4.539
+      }
+    },
+    {
+      "wallMs": 10.602499999979045,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.434,
+        "db-page": 1.875,
+        "serialize": 0.023,
+        "total": 4.466
+      }
+    },
+    {
+      "wallMs": 10.510900000052061,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.434,
+        "db-page": 1.885,
+        "serialize": 0.024,
+        "total": 4.513
+      }
+    },
+    {
+      "wallMs": 10.45729999995092,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.411,
+        "db-page": 1.843,
+        "serialize": 0.023,
+        "total": 4.407
+      }
+    },
+    {
+      "wallMs": 10.411099999968428,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.354,
+        "db-page": 1.981,
+        "serialize": 0.024,
+        "total": 4.489
+      }
+    },
+    {
+      "wallMs": 11.219699999957811,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 3.075,
+        "db-page": 1.918,
+        "serialize": 0.024,
+        "total": 5.171
+      }
+    },
+    {
+      "wallMs": 10.74969999998575,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.487,
+        "db-page": 1.88,
+        "serialize": 0.024,
+        "total": 4.585
+      }
+    },
+    {
+      "wallMs": 10.541800000006333,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.391,
+        "db-page": 1.978,
+        "serialize": 0.023,
+        "total": 4.53
+      }
+    },
+    {
+      "wallMs": 13.013600000005681,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 3.007,
+        "db-page": 2.42,
+        "serialize": 0.023,
+        "total": 5.595
+      }
+    },
+    {
+      "wallMs": 11.772999999986496,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.627,
+        "db-page": 2.135,
+        "serialize": 0.024,
+        "total": 4.931
+      }
+    },
+    {
+      "wallMs": 10.84709999995539,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.348,
+        "db-page": 1.877,
+        "serialize": 0.023,
+        "total": 4.38
+      }
+    },
+    {
+      "wallMs": 10.617099999974016,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.437,
+        "db-page": 1.85,
+        "serialize": 0.029,
+        "total": 4.456
+      }
+    },
+    {
+      "wallMs": 11.099600000015926,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.513,
+        "db-page": 1.926,
+        "serialize": 0.025,
+        "total": 4.6
+      }
+    },
+    {
+      "wallMs": 10.87410000001546,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.386,
+        "db-page": 2.21,
+        "serialize": 0.024,
+        "total": 4.756
+      }
+    },
+    {
+      "wallMs": 10.631899999978486,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.356,
+        "db-page": 1.883,
+        "serialize": 0.024,
+        "total": 4.397
+      }
+    },
+    {
+      "wallMs": 10.502399999997579,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.456,
+        "db-page": 1.851,
+        "serialize": 0.023,
+        "total": 4.474
+      }
+    },
+    {
+      "wallMs": 11.042000000015832,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.395,
+        "db-page": 2.311,
+        "serialize": 0.07,
+        "total": 4.918
+      }
+    },
+    {
+      "wallMs": 10.73629999998957,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.36,
+        "db-page": 1.933,
+        "serialize": 0.023,
+        "total": 4.463
+      }
+    },
+    {
+      "wallMs": 11.246099999989383,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.987,
+        "db-page": 1.961,
+        "serialize": 0.028,
+        "total": 5.14
+      }
+    },
+    {
+      "wallMs": 11.226800000004005,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.795,
+        "db-page": 1.976,
+        "serialize": 0.036,
+        "total": 4.939
+      }
+    },
+    {
+      "wallMs": 11.260599999979604,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.452,
+        "db-page": 2.013,
+        "serialize": 0.023,
+        "total": 4.62
+      }
+    },
+    {
+      "wallMs": 11.778400000010151,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.514,
+        "db-page": 2.042,
+        "serialize": 0.027,
+        "total": 4.769
+      }
+    },
+    {
+      "wallMs": 10.703799999959301,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.389,
+        "db-page": 1.972,
+        "serialize": 0.024,
+        "total": 4.538
+      }
+    },
+    {
+      "wallMs": 10.599599999957718,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.395,
+        "db-page": 2.006,
+        "serialize": 0.036,
+        "total": 4.574
+      }
+    },
+    {
+      "wallMs": 11.17269999999553,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.464,
+        "db-page": 1.922,
+        "serialize": 0.027,
+        "total": 4.548
+      }
+    },
+    {
+      "wallMs": 11.62430000002496,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.743,
+        "db-page": 1.98,
+        "serialize": 0.023,
+        "total": 4.899
+      }
+    },
+    {
+      "wallMs": 10.65500000002794,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.498,
+        "db-page": 1.999,
+        "serialize": 0.024,
+        "total": 4.67
+      }
+    },
+    {
+      "wallMs": 10.8747999999905,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.445,
+        "db-page": 1.841,
+        "serialize": 0.034,
+        "total": 4.451
+      }
+    },
+    {
+      "wallMs": 10.552500000048894,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.457,
+        "db-page": 1.873,
+        "serialize": 0.024,
+        "total": 4.493
+      }
+    },
+    {
+      "wallMs": 10.678000000014435,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.392,
+        "db-page": 1.976,
+        "serialize": 0.024,
+        "total": 4.576
+      }
+    },
+    {
+      "wallMs": 12.234699999971781,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.364,
+        "db-page": 2.54,
+        "serialize": 0.025,
+        "total": 5.077
+      }
+    },
+    {
+      "wallMs": 12.485700000019278,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.489,
+        "db-page": 2.202,
+        "serialize": 0.044,
+        "total": 4.881
+      }
+    },
+    {
+      "wallMs": 12.115499999956228,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.591,
+        "db-page": 2.07,
+        "serialize": 0.024,
+        "total": 4.822
+      }
+    },
+    {
+      "wallMs": 12.63810000004014,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 3.036,
+        "db-page": 2.246,
+        "serialize": 0.024,
+        "total": 5.514
+      }
+    },
+    {
+      "wallMs": 11.694199999968987,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.975,
+        "db-page": 2.212,
+        "serialize": 0.027,
+        "total": 5.445
+      }
+    },
+    {
+      "wallMs": 11.092799999983981,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.403,
+        "db-page": 1.926,
+        "serialize": 0.024,
+        "total": 4.501
+      }
+    },
+    {
+      "wallMs": 13.630799999984447,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.99,
+        "db-page": 3.816,
+        "serialize": 0.036,
+        "total": 6.988
+      }
+    },
+    {
+      "wallMs": 10.602899999998044,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.468,
+        "db-page": 1.908,
+        "serialize": 0.024,
+        "total": 4.539
+      }
+    },
+    {
+      "wallMs": 11.167300000030082,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.444,
+        "db-page": 2.363,
+        "serialize": 0.024,
+        "total": 4.971
+      }
+    },
+    {
+      "wallMs": 11.487599999993108,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.427,
+        "db-page": 1.884,
+        "serialize": 0.024,
+        "total": 4.483
+      }
+    },
+    {
+      "wallMs": 11.129599999985658,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.411,
+        "db-page": 2.101,
+        "serialize": 0.067,
+        "total": 4.724
+      }
+    },
+    {
+      "wallMs": 14.071400000015274,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.945,
+        "db-page": 3.543,
+        "serialize": 0.03,
+        "total": 6.66
+      }
+    },
+    {
+      "wallMs": 13.175300000002608,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 3.548,
+        "db-page": 2.531,
+        "serialize": 0.024,
+        "total": 6.277
+      }
+    },
+    {
+      "wallMs": 11.205699999991339,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.604,
+        "db-page": 2.007,
+        "serialize": 0.023,
+        "total": 4.781
+      }
+    },
+    {
+      "wallMs": 10.532999999995809,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.405,
+        "db-page": 1.864,
+        "serialize": 0.023,
+        "total": 4.425
+      }
+    },
+    {
+      "wallMs": 10.799900000041816,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.336,
+        "db-page": 1.891,
+        "serialize": 0.023,
+        "total": 4.408
+      }
+    },
+    {
+      "wallMs": 12.59450000000652,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 3.212,
+        "db-page": 2.565,
+        "serialize": 0.024,
+        "total": 6.003
+      }
+    },
+    {
+      "wallMs": 11.365699999965727,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.464,
+        "db-page": 1.973,
+        "serialize": 0.071,
+        "total": 4.68
+      }
+    },
+    {
+      "wallMs": 12.976900000008754,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 3.81,
+        "db-page": 2.425,
+        "serialize": 0.023,
+        "total": 6.445
+      }
+    },
+    {
+      "wallMs": 10.589600000006612,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.41,
+        "db-page": 1.892,
+        "serialize": 0.024,
+        "total": 4.468
+      }
+    },
+    {
+      "wallMs": 10.916299999982584,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.624,
+        "db-page": 2.024,
+        "serialize": 0.027,
+        "total": 4.811
+      }
+    },
+    {
+      "wallMs": 11.492800000007264,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.484,
+        "db-page": 2.094,
+        "serialize": 0.025,
+        "total": 4.772
+      }
+    },
+    {
+      "wallMs": 10.586000000010245,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.393,
+        "db-page": 1.989,
+        "serialize": 0.024,
+        "total": 4.539
+      }
+    },
+    {
+      "wallMs": 11.064799999992829,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.856,
+        "db-page": 2.062,
+        "serialize": 0.023,
+        "total": 5.079
+      }
+    },
+    {
+      "wallMs": 11.084499999997206,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.506,
+        "db-page": 1.989,
+        "serialize": 0.024,
+        "total": 4.654
+      }
+    },
+    {
+      "wallMs": 10.533600000024308,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.464,
+        "db-page": 1.983,
+        "serialize": 0.023,
+        "total": 4.605
+      }
+    },
+    {
+      "wallMs": 10.759599999990314,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.343,
+        "db-page": 1.904,
+        "serialize": 0.031,
+        "total": 4.43
+      }
+    },
+    {
+      "wallMs": 11.71710000000894,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.469,
+        "db-page": 3.021,
+        "serialize": 0.024,
+        "total": 5.649
+      }
+    },
+    {
+      "wallMs": 11.118500000040513,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.41,
+        "db-page": 1.857,
+        "serialize": 0.028,
+        "total": 4.446
+      }
+    },
+    {
+      "wallMs": 10.998699999996461,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.525,
+        "db-page": 1.942,
+        "serialize": 0.027,
+        "total": 4.632
+      }
+    },
+    {
+      "wallMs": 11.895400000037625,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.534,
+        "db-page": 1.945,
+        "serialize": 0.025,
+        "total": 4.678
+      }
+    },
+    {
+      "wallMs": 11.806400000001304,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.392,
+        "db-page": 2.398,
+        "serialize": 0.023,
+        "total": 4.944
+      }
+    },
+    {
+      "wallMs": 11.443099999974947,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.41,
+        "db-page": 1.893,
+        "serialize": 0.027,
+        "total": 4.465
+      }
+    },
+    {
+      "wallMs": 10.987399999983609,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.347,
+        "db-page": 1.976,
+        "serialize": 0.043,
+        "total": 4.544
+      }
+    },
+    {
+      "wallMs": 13.824000000022352,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 3.889,
+        "db-page": 3.291,
+        "serialize": 0.024,
+        "total": 7.343
+      }
+    },
+    {
+      "wallMs": 11.527499999967404,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.47,
+        "db-page": 2.199,
+        "serialize": 0.035,
+        "total": 4.843
+      }
+    },
+    {
+      "wallMs": 11.143199999991339,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.454,
+        "db-page": 2.022,
+        "serialize": 0.024,
+        "total": 4.646
+      }
+    },
+    {
+      "wallMs": 10.864299999957439,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.485,
+        "db-page": 2.011,
+        "serialize": 0.023,
+        "total": 4.668
+      }
+    },
+    {
+      "wallMs": 11.2833999999566,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.924,
+        "db-page": 1.916,
+        "serialize": 0.029,
+        "total": 5.025
+      }
+    },
+    {
+      "wallMs": 10.762500000011642,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.45,
+        "db-page": 2.009,
+        "serialize": 0.023,
+        "total": 4.628
+      }
+    },
+    {
+      "wallMs": 10.551700000010896,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.412,
+        "db-page": 1.913,
+        "serialize": 0.022,
+        "total": 4.477
+      }
+    },
+    {
+      "wallMs": 11.26699999999255,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.348,
+        "db-page": 1.95,
+        "serialize": 0.027,
+        "total": 4.461
+      }
+    },
+    {
+      "wallMs": 10.981800000008661,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.602,
+        "db-page": 2.093,
+        "serialize": 0.043,
+        "total": 4.874
+      }
+    },
+    {
+      "wallMs": 10.886899999983143,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.452,
+        "db-page": 1.872,
+        "serialize": 0.022,
+        "total": 4.477
+      }
+    },
+    {
+      "wallMs": 10.414199999999255,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.356,
+        "db-page": 1.896,
+        "serialize": 0.022,
+        "total": 4.405
+      }
+    },
+    {
+      "wallMs": 11.449800000002142,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 3.002,
+        "db-page": 2.04,
+        "serialize": 0.022,
+        "total": 5.198
+      }
+    },
+    {
+      "wallMs": 10.757199999992736,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.459,
+        "db-page": 1.804,
+        "serialize": 0.022,
+        "total": 4.418
+      }
+    },
+    {
+      "wallMs": 10.553000000014435,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.479,
+        "db-page": 1.917,
+        "serialize": 0.022,
+        "total": 4.55
+      }
+    },
+    {
+      "wallMs": 10.854999999981374,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.384,
+        "db-page": 1.938,
+        "serialize": 0.025,
+        "total": 4.548
+      }
+    },
+    {
+      "wallMs": 11.569299999973737,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.466,
+        "db-page": 2.277,
+        "serialize": 0.024,
+        "total": 4.9
+      }
+    },
+    {
+      "wallMs": 10.962400000018533,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.394,
+        "db-page": 1.966,
+        "serialize": 0.022,
+        "total": 4.515
+      }
+    },
+    {
+      "wallMs": 10.617999999958556,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.431,
+        "db-page": 1.952,
+        "serialize": 0.022,
+        "total": 4.543
+      }
+    },
+    {
+      "wallMs": 10.94049999996787,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.636,
+        "db-page": 1.986,
+        "serialize": 0.022,
+        "total": 4.777
+      }
+    },
+    {
+      "wallMs": 10.788999999989755,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.472,
+        "db-page": 1.959,
+        "serialize": 0.023,
+        "total": 4.586
+      }
+    },
+    {
+      "wallMs": 10.585499999986496,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.524,
+        "db-page": 1.865,
+        "serialize": 0.022,
+        "total": 4.546
+      }
+    },
+    {
+      "wallMs": 10.688800000003539,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.411,
+        "db-page": 1.842,
+        "serialize": 0.042,
+        "total": 4.43
+      }
+    },
+    {
+      "wallMs": 10.6420999999973,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.465,
+        "db-page": 1.99,
+        "serialize": 0.022,
+        "total": 4.609
+      }
+    },
+    {
+      "wallMs": 10.555400000012014,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.451,
+        "db-page": 1.877,
+        "serialize": 0.021,
+        "total": 4.481
+      }
+    },
+    {
+      "wallMs": 10.86079999996582,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.439,
+        "db-page": 1.875,
+        "serialize": 0.023,
+        "total": 4.471
+      }
+    },
+    {
+      "wallMs": 10.759400000039022,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.384,
+        "db-page": 2.043,
+        "serialize": 0.022,
+        "total": 4.582
+      }
+    },
+    {
+      "wallMs": 11.002600000007078,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.541,
+        "db-page": 1.98,
+        "serialize": 0.022,
+        "total": 4.681
+      }
+    },
+    {
+      "wallMs": 10.712400000018533,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.437,
+        "db-page": 1.941,
+        "serialize": 0.023,
+        "total": 4.541
+      }
+    },
+    {
+      "wallMs": 11.832700000028126,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.716,
+        "db-page": 2.881,
+        "serialize": 0.022,
+        "total": 5.755
+      }
+    },
+    {
+      "wallMs": 10.955599999986589,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.363,
+        "db-page": 1.976,
+        "serialize": 0.022,
+        "total": 4.495
+      }
+    },
+    {
+      "wallMs": 10.76280000002589,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.487,
+        "db-page": 1.887,
+        "serialize": 0.022,
+        "total": 4.529
+      }
+    },
+    {
+      "wallMs": 10.78169999999227,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 2.523,
+        "db-page": 1.963,
+        "serialize": 0.023,
+        "total": 4.642
+      }
+    },
+    {
+      "wallMs": 13.404399999999441,
+      "bytes": 7242,
+      "timing": {
+        "db-count": 5.011,
+        "db-page": 2.206,
+        "serialize": 0.022,
+        "total": 7.371
+      }
+    }
+  ],
+  "wall": {
+    "n": 200,
+    "p50": 10.916299999982584,
+    "p95": 13.259999999951106,
+    "min": 10.241199999989476,
+    "max": 16.50239999999758
+  },
+  "db": {
+    "n": 200,
+    "p50": 4.467,
+    "p95": 6.4879999999999995,
+    "min": 4.211,
+    "max": 8.801
+  },
+  "dbCount": {
+    "n": 200,
+    "p50": 2.465,
+    "p95": 3.373,
+    "min": 2.321,
+    "max": 5.723
+  },
+  "dbPage": {
+    "n": 200,
+    "p50": 1.989,
+    "p95": 2.97,
+    "min": 1.804,
+    "max": 4.262
+  },
+  "serialize": {
+    "n": 200,
+    "p50": 0.024,
+    "p95": 0.055,
+    "min": 0.021,
+    "max": 0.095
+  },
+  "total": {
+    "n": 200,
+    "p50": 4.646,
+    "p95": 6.66,
+    "min": 4.368,
+    "max": 9.068
+  },
+  "bytes": 7242
+}
