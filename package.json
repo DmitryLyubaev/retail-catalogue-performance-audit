@@ -13,10 +13,22 @@
   "scripts": {
     "db:up": "node scripts/db-up.mjs",
     "db:down": "node scripts/compose.mjs stop",
-    "typecheck": "tsc -p tsconfig.json --noEmit",
-    "test:unit": "vitest run tests/unit"
+    "typecheck": "npm run build:shared && tsc -p tsconfig.json --noEmit && tsc -p apps/api/tsconfig.json --noEmit && vue-tsc -p apps/web/tsconfig.json --noEmit",
+    "test:unit": "vitest run tests/unit",
+    "seed": "tsx scripts/seed.ts",
+    "build:shared": "npm run build -w @rcpa/shared",
+    "build:api": "npm run build:shared && npm run build -w @rcpa/api",
+    "start:api": "node apps/api/dist/main.js",
+    "verify": "tsx scripts/verify.ts",
+    "build:web": "npm run build -w @rcpa/web",
+    "preview:web": "npm run preview -w @rcpa/web -- --port 4445 --strictPort --host 127.0.0.1",
+    "test:e2e": "npm run build:api && npm run build:web && playwright test",
+    "dev": "concurrently -n api,web \"npm:dev:api\" \"npm:dev:web\"",
+    "dev:api": "npm run build:shared && tsc -p apps/api/tsconfig.json && concurrently -n tsc,node \"tsc -w --preserveWatchOutput -p apps/api/tsconfig.json\" \"node --watch apps/api/dist/main.js\"",
+    "dev:web": "npm exec -w @rcpa/web vite"
   },
   "devDependencies": {
+    "@playwright/test": "^1.65.2",
     "@types/node": "^26.6.11",
     "@types/pg": "^8.23.1",
     "concurrently": "^10.1.0",
